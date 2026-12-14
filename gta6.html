@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GTA 6</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    nav {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #ddd;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      padding: 15px;
+      color: #333;
+      text-decoration: none;
+    }
+
+    nav a:first-child {
+      background: #a64b78;
+      color: white;
+    }
+
+    .banner {
+      background: #333;
+      color: white;
+      padding: 20px;
+    }
+
+    video {
+      width: 100%;
+      background: #111;
+      aspect-ratio: 16 / 9;
+    }
+
+    .info {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: #ddd;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .two-columns {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .three-columns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    section {
+      background: white;
+      padding: 20px;
+    }
+
+    h3 {
+      border-left: 4px solid #a64b78;
+      padding-left: 10px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h2>GRAND THEFT AUTO VI</h2>
+    </header>
+
+    <nav>
+      <a href="#">Главная</a>
+      <a href="#video">Видео</a>
+      <a href="#about">Об игре</a>
+      <a href="#heroes">Герои</a>
+    </nav>
+
+    <div class="banner" id="video">
+      <h2>GTA 6 — возвращение в Вайс-Сити</h2>
+      <video controls>
+        <source src="gta6.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="info">
+      <span>Rockstar Games</span>
+      <span>Открытый мир</span>
+      <span>Vice City</span>
+    </div>
+
+    <div class="two-columns">
+      <section id="about">
+        <h3>Об игре</h3>
+        <p>GTA 6 — игра с открытым миром, действие которой происходит в вымышленном штате Леонида.</p>
+      </section>
+
+      <section id="heroes">
+        <h3>Главные герои</h3>
+        <p>Джейсон и Люсия — главные персонажи игры, история которых связана с преступным миром.</p>
+      </section>
+    </div>
+
+    <div class="three-columns">
+      <section>
+        <h3>Вайс-Сити</h3>
+        <p>Большой город с пляжами, небоскрёбами и ночными клубами.</p>
+      </section>
+
+      <section>
+        <h3>Транспорт</h3>
+        <p>Автомобили, мотоциклы, лодки и другие виды транспорта.</p>
+      </section>
+
+      <section>
+        <h3>Открытый мир</h3>
+        <p>Исследование города, выполнение заданий и свободное перемещение по карте.</p>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <p>GTA 6 | Неофициальный фан-сайт</p>
+  </footer>
+
+</body>
+</html>
